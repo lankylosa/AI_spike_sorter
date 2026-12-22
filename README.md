@@ -1,4 +1,4 @@
-# Spike detection and classification (EE32009 coursework)
+# Spike detection and classification
 
 Finds each spike in a cortical recording and classifies which of five neuron
 types produced it, then writes the `Index` and `Class` vectors for datasets
